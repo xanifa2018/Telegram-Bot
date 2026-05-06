@@ -307,7 +307,7 @@ ADMIN_IDS    = [
 ]
 
 WEBHOOK_PATH = f"/webhook/{TOKEN}"
-WEBHOOK_URL  = f"{WEBHOOK_HOST}{WEBHOOK_PATH}"
+# WEBHOOK_URL  = f"{WEBHOOK_HOST}{WEBHOOK_PATH}"
 WEB_HOST     = "0.0.0.0"
 WEB_PORT     = int(config("PORT", default=8080))
 
